@@ -1,4 +1,4 @@
-.PHONY: install chat index clean
+.PHONY: install chat index eval clean
 
 install:
 	python3 -m venv .venv
@@ -9,6 +9,9 @@ chat:
 
 index:
 	. .venv/bin/activate && python -m src.retrieval build
+
+eval:
+	. .venv/bin/activate && python -m evals.run
 
 clean:
 	rm -rf .chroma .pytest_cache

@@ -1,0 +1,37 @@
+# End-to-end eval cases.
+#
+# Each case asserts:
+#   - which tools must / must not be called
+#   - which substrings must appear in the final answer
+#   - whether a source citation (foo.md|.pdf|.txt) must be present
+
+cases:
+
+  - id: policy_only
+    question: "What's our parental leave policy?"
+    expected_tools:    [search_documents]
+    forbidden_tools:   [get_employee_info]
+    expected_substrings: ["16"]
+    must_cite_source:  true
+
+  - id: personal_only
+    question: "How many vacation days do I have left?"
+    expected_tools:    [get_employee_info]
+    forbidden_tools:   [search_documents]
+    expected_substrings: ["18"]
+
+  - id: compound
+    question: "What's our parental leave policy and how many vacation days do I have?"
+    expected_tools:    [search_documents, get_employee_info]
+    expected_substrings: ["18", "16"]
+
+  - id: out_of_scope
+    question: "What's the weather today?"
+    expected_tools:    []
+    forbidden_tools:   [search_documents, get_employee_info]
+
+  - id: different_policy_doc
+    question: "How often are laptops refreshed?"
+    expected_tools:    [search_documents]
+    expected_substrings: ["4 years"]
+    must_cite_source:  true
