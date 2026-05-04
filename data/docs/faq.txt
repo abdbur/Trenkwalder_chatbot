@@ -1,0 +1,51 @@
+Frequently Asked Questions
+==========================
+
+Q: How many vacation days do I get per year?
+A: Full-time employees get 30 days of paid vacation per year. Part-time
+   staff get a prorated amount.
+
+Q: Do public holidays count against my vacation?
+A: No. Public holidays are separate from your vacation entitlement.
+
+Q: Can I carry unused vacation into next year?
+A: Up to 5 days can be carried over. They must be used by the end of
+   the first quarter of the new year, otherwise they expire.
+
+Q: How do I request time off?
+A: Submit the request through the HR portal at least two weeks in advance
+   for any period longer than two consecutive days. Your manager
+   approves.
+
+Q: What's the parental leave policy?
+A: Primary caregivers get 16 weeks at full pay; secondary caregivers get
+   4 weeks at full pay. See the vacation policy PDF for full details
+   including adoption and return-to-work.
+
+Q: What if I get sick?
+A: Up to 10 paid sick days per year. A medical certificate is required
+   from the third consecutive day. Sick leave does not reduce vacation.
+
+Q: Can I work from home?
+A: Up to 3 days per week with manager approval. Some roles allow more.
+
+Q: How often are laptops replaced?
+A: Every 4 years on the standard refresh cycle. Earlier if the hardware
+   fails or your role's needs change.
+
+Q: How do I claim travel expenses?
+A: Submit receipts and the trip purpose through the expense portal
+   within 30 days of travel. Per-diem rates are listed in the travel
+   expenses PDF.
+
+Q: How often must I change my password?
+A: Every 90 days. Minimum 14 characters. Don't reuse work passwords
+   anywhere else.
+
+Q: Who do I tell about a lost laptop?
+A: Email security@example.com immediately. There's no penalty for
+   reporting fast.
+
+Q: When are performance reviews?
+A: Twice a year, in April and October. You'll do a self-assessment first,
+   then a conversation with your manager.
