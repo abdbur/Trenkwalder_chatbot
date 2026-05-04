@@ -6,6 +6,8 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
+from src.messages import MISSING_API_KEY
+
 load_dotenv()
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -25,9 +27,7 @@ class Settings:
 
     def require_api_key(self) -> None:
         if not self.openai_api_key:
-            raise RuntimeError(
-                "OPENAI_API_KEY is not set. Copy .env.example to .env and fill it in."
-            )
+            raise RuntimeError(MISSING_API_KEY)
 
 
 def _load() -> Settings:
